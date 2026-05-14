@@ -1,0 +1,9 @@
+numpy>=1.23,<2.0
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+streamlit>=1.25
+tensorflow>=2.10,<2.16
+reservoirpy>=0.3.10
+joblib>=1.2
+h5py>=3.8
